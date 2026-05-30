@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Box Model Example</title>
+  <style>
+    .box {
+      width: 200px;
+      height: 100px;
+      background-color: #f0f0f0; /* This highlights the content area */
+      
+      padding: 60px; /* Space between content and border */
+      border: 5px solid #333; /* Surrounds padding and content */
+      margin: 20px; /* Space between this element and others */
+    }
+
+    body {
+      background-color: #e3f2fd;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <p>This is the Content Area.</p>
+  </div>
+  <p>Box Model: Content → Padding → Border → Margin</p>
+</body>
+</html>

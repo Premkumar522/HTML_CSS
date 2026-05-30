@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+     <head>
+          <title> CALCULATOR</title>
+          <style>
+                body
+                      {
+                      font-family:arial,sans-serif;
+                       display:flex;
+                       justify-content:creater;
+                       align-items:centre;
+                       height:50vh;
+                       background-color:gold;
+                      }
+               #calculator{
+                         position:absolute;
+                         top:30%;
+                         background:white;
+                         padding:40px;
+                         top:10%;
+                         left:20%;
+                         border-radius:5px;
+                         box-shadow:0 0 5px rgba(0,0,0,0.1);
+                        }
+    input[type="text"],button{
+                       width:100%;
+                       padding:10px;
+                       margin:10px;
+                       font-size:16px;
+                       }
+    button{
+           background-color:yellow;
+           color:white;
+           border:none;
+           border-radius:5px;
+           curser:pointer;
+          }
+    button:hover{
+                 background-color:blueviolet;
+                 }
+   </style>
+    </head>
+       <body>
+            <div id="calculator">
+                <h2> simple calculator</h2>
+                 <input type="text" id="num1" placeholder="enter first number"/>
+                  <input type="text" id="num2" placeholder="enter second number"/>
+                  <select id="operation">
+                         <option value="+">add</option>
+                         <option value="-">subtract</option>
+                         <option value="/">division</option>
+                         <option value="*">multiplication</option> 
+                   </select>
+                   <button onclick="calculator()">calculate</button>
+                   <h3 id="result">Result:</h3>
+                   </div>
+                   <script>
+                       function calculate(){
+                        const num1=parse Float(document.getelementById('num1').value);
+                       const num2=parseFloat(document.getelementById('num2').value);                  
+                       const operation=document.getElementById('operation');
+                let result; 
+               if(isNaN(num1)|| isNaN(num2)){
+                              result="please enter valid numbes.r";
+                              }
+                            else{
+                               switch(operation){
+                                 case'+':
+                                      result=num1 + num2;
+                                      document.write(result);
+                                      break;
+                                  case'-':
+                                      result=num1 - num2;
+                                       document.write(result);
+                                      break;
+                                   case'*':
+                                       result=num1 * num2;
+                                       document.write(result);
+                                       break;
+                                 case'/':
+                                  result = num1! == 0 ? num / num2:"cannot divide by zero";
+                                       document.write(result);
+                                       break;
+                                    default:
+                                           result="invalid operation";
+                                           document.write(result);
+                                   }
+                                 }
+                    var ele=document.getelementbyld(result);
+                    ele.innertext="Result:"+result;
+                    }
+                    </script>
+           </body>
+          </html>
+                           
+             
+                         
+     

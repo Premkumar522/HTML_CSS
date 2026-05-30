@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Styling Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Selector: h1, Property: color, Value: green */
+        h1 {
+            color: green;
+        }
+
+        /* Selector: .internal-style, Property: background-color, Value: lightblue */
+        .internal-style {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        /* Selector: #externalDemo, Property: font-style, Value: italic */
+        #externalDemo {
+            font-style: italic;
+        }
+    </style>
+
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="internal.css">
+</head>
+<body>
+
+    <!-- Inline CSS -->
+    <p style="color: red; font-weight: bold;">
+        This paragraph uses inline style. (Selector: element itself, Properties: color, font-weight, Values: red, bold)
+    </p>
+
+    <!-- Internal CSS applied using class selector -->
+    <div class="internal-style">
+        This div uses internal CSS. (Selector: .internal-style, Property: background-color, Value: lightblue)
+    </div>
+
+    <!-- Internal CSS applied using element selector -->
+    <h1>This heading is styled using internal CSS. (Selector: h1)</h1>
+
+    <!-- External CSS applied using ID selector -->
+    <p id="externalDemo">This paragraph is styled using external CSS. (Selector: #externalDemo)</p>
+
+</body>
+</html>

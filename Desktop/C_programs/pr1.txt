@@ -1,0 +1,26 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    int m,n,sum_div=0,sum_n_div=0,i,sum,tol;
+    printf("enter a n and m number:");
+    scanf("%d %d",&n,&m);
+    for(i=0;i<=m;i++)
+       {
+           if(i%n==0)
+           {
+               sum_div=sum_div+i;
+           }
+           else
+           {
+               sum_n_div=sum_n_div+i;
+           }
+       }
+       printf("\n%d",sum_div);
+       printf("\n%d",sum_n_div);
+       tol=sum_n_div-sum_div;
+       printf("\nfinal_result:");
+      printf("%d",tol); 
+        return 0;
+}
